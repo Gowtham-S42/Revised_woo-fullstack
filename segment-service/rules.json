@@ -1,0 +1,4 @@
+{
+  "rulesText": "category = Smartphones\ntags != Samsung\nstock_quantity >= 10"
+}
+
